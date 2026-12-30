@@ -31,7 +31,7 @@ python3 -m unittest discover -s tests -v
 - `sources.json`：订阅源清单，每个源可配置多个候选镜像，按顺序回退
 - `.github/workflows/update.yml`：GitHub Actions 定时任务（每 30 分钟 + 手动触发 + push 触发）
 - `run_local.command` / `run_local.bat`：macOS / Windows 一键本地运行
-- `tests/test_aggregate.py`：标准库 `unittest` 单元测试（20 项）
+- `tests/test_aggregate.py`：标准库 `unittest` 单元测试（21 项）
 - `docs/`：随包附带的一次真实运行输出样例
 - `LICENSE`：MIT
 
