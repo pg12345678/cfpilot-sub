@@ -107,6 +107,8 @@ def fetch_source(src, now, timeout, max_bytes):
 
 
 def parse_host_port(uri):
+    if "://" not in uri:
+        return None
     scheme = uri.split("://", 1)[0].lower()
     rest = uri.split("://", 1)[1]
     try:
