@@ -1,0 +1,37 @@
+name: Update free subscription
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Aggregate sources
+        run: python3 aggregate.py --out docs --max-nodes 2000 --probe
+
+      - name: Commit and push
+        run: |
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: auto update subscription $(date -u +%FT%TZ)"
+            git push
+          fi

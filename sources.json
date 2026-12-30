@@ -1,0 +1,340 @@
+[
+  {
+    "name": "Radikal Top100（上游实测存活前100）",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/top100.txt",
+      "https://gcore.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/top100.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"
+    ]
+  },
+  {
+    "name": "MetaFetch 精选池",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/lanzm/MetaFetch@master/list.txt",
+      "https://gcore.jsdelivr.net/gh/lanzm/MetaFetch@master/list.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组1",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub1.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub1.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub1.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组2",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub2.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub2.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub2.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组3",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub3.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub3.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub3.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组4",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub4.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub4.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub4.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组5",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub5.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub5.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub5.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 分组6",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub6.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub6.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/subs/sub6.txt"
+    ]
+  },
+  {
+    "name": "MatinGhanbari 合集",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/all_sub.txt",
+      "https://gcore.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/all_sub.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/all_sub.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 全量合集",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/all_configs.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/all_configs.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组1",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub1.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub1.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub1.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组2",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub2.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub2.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub2.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组3",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub3.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub3.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub3.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组4",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub4.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub4.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub4.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组5",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub5.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub5.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub5.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组6",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub6.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub6.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub6.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组7",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub7.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub7.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组8",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub8.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub8.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组9",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub9.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub9.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub9.txt"
+    ]
+  },
+  {
+    "name": "SolVPN 分组10",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub10.txt",
+      "https://gcore.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub10.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt"
+    ]
+  },
+  {
+    "name": "海内外 free-nodes",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
+      "https://gcore.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt"
+    ]
+  },
+  {
+    "name": "Pawdroid / Free-servers",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
+      "https://gcore.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
+    ]
+  },
+  {
+    "name": "ripaojiedian 节点池",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/ripaojiedian/freenode@main/sub",
+      "https://gcore.jsdelivr.net/gh/ripaojiedian/freenode@main/sub",
+      "https://ghproxy.net/https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
+    ]
+  },
+  {
+    "name": "TGParse Trojan",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/trojan",
+      "https://gcore.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/trojan",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/trojan"
+    ]
+  },
+  {
+    "name": "TGParse Hysteria2",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/hysteria2",
+      "https://gcore.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/hysteria2",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hysteria2"
+    ]
+  },
+  {
+    "name": "TGParse VMess",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vmess",
+      "https://gcore.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vmess",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/vmess"
+    ]
+  },
+  {
+    "name": "TGParse VLESS",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vless",
+      "https://gcore.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vless",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/vless"
+    ]
+  },
+  {
+    "name": "TGParse Shadowsocks",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/ss",
+      "https://gcore.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/ss",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/ss"
+    ]
+  },
+  {
+    "name": "NoMoreWalls",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
+      "https://gcore.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
+    ]
+  },
+  {
+    "name": "ermaozi v2ray",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
+      "https://gcore.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt"
+    ]
+  },
+  {
+    "name": "Auto_proxy 长期订阅",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/w1770946466/Auto_proxy@main/Long_term_subscription_num",
+      "https://gcore.jsdelivr.net/gh/w1770946466/Auto_proxy@main/Long_term_subscription_num",
+      "https://ghproxy.net/https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num"
+    ]
+  },
+  {
+    "name": "mahdibland Eternity",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/mahdibland/ShadowsocksAggregator@master/Eternity.txt",
+      "https://gcore.jsdelivr.net/gh/mahdibland/ShadowsocksAggregator@master/Eternity.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt"
+    ]
+  },
+  {
+    "name": "zhangkai speednodes",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/zhangkaiitugithub/passcro@main/speednodes.txt",
+      "https://gcore.jsdelivr.net/gh/zhangkaiitugithub/passcro@main/speednodes.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.txt"
+    ]
+  },
+  {
+    "name": "shaoyouvip 每日实测",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt",
+      "https://gcore.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/shaoyouvip/free/main/base64.txt"
+    ]
+  },
+  {
+    "name": "Ruk1ng001 freeSub",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/Ruk1ng001/freeSub@main/v2ray",
+      "https://gcore.jsdelivr.net/gh/Ruk1ng001/freeSub@main/v2ray",
+      "https://ghproxy.net/https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray"
+    ]
+  },
+  {
+    "name": "freefq",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/freefq/free@master/v2",
+      "https://gcore.jsdelivr.net/gh/freefq/free@master/v2",
+      "https://ghproxy.net/https://raw.githubusercontent.com/freefq/free/master/v2"
+    ]
+  },
+  {
+    "name": "free18",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/free18/v2ray@main/v.txt",
+      "https://gcore.jsdelivr.net/gh/free18/v2ray@main/v.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/free18/v2ray/main/v.txt"
+    ]
+  },
+  {
+    "name": "vxiaov free_proxies",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/vxiaov/free_proxies@main/links.txt",
+      "https://gcore.jsdelivr.net/gh/vxiaov/free_proxies@main/links.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/vxiaov/free_proxies/main/links.txt"
+    ]
+  },
+  {
+    "name": "Radikal 全量池",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs.txt",
+      "https://gcore.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt"
+    ]
+  },
+  {
+    "name": "Radikal base64 全量",
+    "candidates": [
+      "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
+      "https://gcore.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
+      "https://ghproxy.net/https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs_base64.txt"
+    ]
+  },
+  {
+    "name": "nodefree 每日节点",
+    "candidates": [
+      "https://node.nodefree.me/{yyyy}/{MM}/{yyyyMMdd}.txt"
+    ]
+  },
+  {
+    "name": "v2rayshare 每日节点",
+    "candidates": [
+      "https://static.v2rayshare.net/{yyyy}/{MM}/{yyyyMMdd}.txt"
+    ]
+  },
+  {
+    "name": "oneclash 每日节点",
+    "candidates": [
+      "https://oss.oneclash.cc/{yyyy}/{MM}/{yyyyMMdd}.txt"
+    ]
+  }
+]

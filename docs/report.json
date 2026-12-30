@@ -1,0 +1,399 @@
+{
+  "updated_at": "2026-12-29T19:03:10+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources_total": 43,
+  "sources_ok": 43,
+  "unique_nodes": 17252,
+  "max_nodes": 1200,
+  "probe_enabled": true,
+  "selected_nodes": 402,
+  "sources": [
+    {
+      "name": "Radikal Top100（上游实测存活前100）",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/top100.txt",
+      "latency_ms": 1097,
+      "speed_kbps": 23.8,
+      "node_count": 100,
+      "error": null
+    },
+    {
+      "name": "MetaFetch 精选池",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/lanzm/MetaFetch@master/list.txt",
+      "latency_ms": 1068,
+      "speed_kbps": 53.5,
+      "node_count": 231,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组1",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub1.txt",
+      "latency_ms": 988,
+      "speed_kbps": 71.6,
+      "node_count": 195,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组2",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub2.txt",
+      "latency_ms": 1303,
+      "speed_kbps": 61.4,
+      "node_count": 199,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组3",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub3.txt",
+      "latency_ms": 868,
+      "speed_kbps": 81.2,
+      "node_count": 200,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组4",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub4.txt",
+      "latency_ms": 837,
+      "speed_kbps": 76.5,
+      "node_count": 199,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组5",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub5.txt",
+      "latency_ms": 911,
+      "speed_kbps": 71.3,
+      "node_count": 199,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 分组6",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub6.txt",
+      "latency_ms": 861,
+      "speed_kbps": 77.2,
+      "node_count": 200,
+      "error": null
+    },
+    {
+      "name": "MatinGhanbari 合集",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/all_sub.txt",
+      "latency_ms": 1732,
+      "speed_kbps": 829.8,
+      "node_count": 3999,
+      "error": null
+    },
+    {
+      "name": "SolVPN 全量合集",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/all_configs.txt",
+      "latency_ms": 923,
+      "speed_kbps": 81.0,
+      "node_count": 346,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组1",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub1.txt",
+      "latency_ms": 764,
+      "speed_kbps": 15.4,
+      "node_count": 48,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组2",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub2.txt",
+      "latency_ms": 815,
+      "speed_kbps": 10.3,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组3",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub3.txt",
+      "latency_ms": 824,
+      "speed_kbps": 15.8,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组4",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub4.txt",
+      "latency_ms": 785,
+      "speed_kbps": 20.4,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组5",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub5.txt",
+      "latency_ms": 923,
+      "speed_kbps": 17.3,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组6",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub6.txt",
+      "latency_ms": 750,
+      "speed_kbps": 20.8,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组7",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub7.txt",
+      "latency_ms": 767,
+      "speed_kbps": 15.7,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组8",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub8.txt",
+      "latency_ms": 750,
+      "speed_kbps": 14.1,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组9",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub9.txt",
+      "latency_ms": 779,
+      "speed_kbps": 12.9,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "SolVPN 分组10",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub10.txt",
+      "latency_ms": 784,
+      "speed_kbps": 19.3,
+      "node_count": 50,
+      "error": null
+    },
+    {
+      "name": "海内外 free-nodes",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
+      "latency_ms": 793,
+      "speed_kbps": 39.2,
+      "node_count": 151,
+      "error": null
+    },
+    {
+      "name": "Pawdroid / Free-servers",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
+      "latency_ms": 943,
+      "speed_kbps": 4.5,
+      "node_count": 12,
+      "error": null
+    },
+    {
+      "name": "ripaojiedian 节点池",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/ripaojiedian/freenode@main/sub",
+      "latency_ms": 852,
+      "speed_kbps": 11.1,
+      "node_count": 29,
+      "error": null
+    },
+    {
+      "name": "TGParse Trojan",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/trojan",
+      "latency_ms": 884,
+      "speed_kbps": 65.2,
+      "node_count": 230,
+      "error": null
+    },
+    {
+      "name": "TGParse Hysteria2",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/hysteria2",
+      "latency_ms": 994,
+      "speed_kbps": 8.0,
+      "node_count": 52,
+      "error": null
+    },
+    {
+      "name": "TGParse VMess",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vmess",
+      "latency_ms": 1522,
+      "speed_kbps": 205.5,
+      "node_count": 884,
+      "error": null
+    },
+    {
+      "name": "TGParse VLESS",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vless",
+      "latency_ms": 1711,
+      "speed_kbps": 750.2,
+      "node_count": 4809,
+      "error": null
+    },
+    {
+      "name": "TGParse Shadowsocks",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/ss",
+      "latency_ms": 1240,
+      "speed_kbps": 202.1,
+      "node_count": 2043,
+      "error": null
+    },
+    {
+      "name": "NoMoreWalls",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
+      "latency_ms": 1067,
+      "speed_kbps": 81.1,
+      "node_count": 333,
+      "error": null
+    },
+    {
+      "name": "ermaozi v2ray",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
+      "latency_ms": 1112,
+      "speed_kbps": 69.7,
+      "node_count": 387,
+      "error": null
+    },
+    {
+      "name": "Auto_proxy 长期订阅",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/w1770946466/Auto_proxy@main/Long_term_subscription_num",
+      "latency_ms": 1117,
+      "speed_kbps": 149.1,
+      "node_count": 560,
+      "error": null
+    },
+    {
+      "name": "mahdibland Eternity",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/mahdibland/ShadowsocksAggregator@master/Eternity.txt",
+      "latency_ms": 860,
+      "speed_kbps": 32.7,
+      "node_count": 200,
+      "error": null
+    },
+    {
+      "name": "zhangkai speednodes",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/zhangkaiitugithub/passcro@main/speednodes.txt",
+      "latency_ms": 906,
+      "speed_kbps": 36.5,
+      "node_count": 63,
+      "error": null
+    },
+    {
+      "name": "shaoyouvip 每日实测",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt",
+      "latency_ms": 832,
+      "speed_kbps": 24.3,
+      "node_count": 45,
+      "error": null
+    },
+    {
+      "name": "Ruk1ng001 freeSub",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/Ruk1ng001/freeSub@main/v2ray",
+      "latency_ms": 784,
+      "speed_kbps": 32.8,
+      "node_count": 33,
+      "error": null
+    },
+    {
+      "name": "freefq",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/freefq/free@master/v2",
+      "latency_ms": 796,
+      "speed_kbps": 8.2,
+      "node_count": 15,
+      "error": null
+    },
+    {
+      "name": "free18",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/free18/v2ray@main/v.txt",
+      "latency_ms": 930,
+      "speed_kbps": 2.0,
+      "node_count": 4,
+      "error": null
+    },
+    {
+      "name": "vxiaov free_proxies",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/vxiaov/free_proxies@main/links.txt",
+      "latency_ms": 971,
+      "speed_kbps": 2.8,
+      "node_count": 10,
+      "error": null
+    },
+    {
+      "name": "Radikal 全量池",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs.txt",
+      "latency_ms": 2141,
+      "speed_kbps": 1106.1,
+      "node_count": 9263,
+      "error": null
+    },
+    {
+      "name": "Radikal base64 全量",
+      "ok": true,
+      "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
+      "latency_ms": 2035,
+      "speed_kbps": 1558.5,
+      "node_count": 9302,
+      "error": null
+    },
+    {
+      "name": "nodefree 每日节点",
+      "ok": true,
+      "url": "https://node.nodefree.me/2026/12/20261229.txt",
+      "latency_ms": 1008,
+      "speed_kbps": 6.7,
+      "node_count": 22,
+      "error": null
+    },
+    {
+      "name": "v2rayshare 每日节点",
+      "ok": true,
+      "url": "https://static.v2rayshare.net/2026/12/20261229.txt",
+      "latency_ms": 974,
+      "speed_kbps": 6.9,
+      "node_count": 22,
+      "error": null
+    },
+    {
+      "name": "oneclash 每日节点",
+      "ok": true,
+      "url": "https://oss.oneclash.cc/2026/12/20261229.txt",
+      "latency_ms": 981,
+      "speed_kbps": 6.9,
+      "node_count": 22,
+      "error": null
+    }
+  ]
+}
