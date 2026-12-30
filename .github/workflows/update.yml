@@ -21,7 +21,7 @@ jobs:
           python-version: "3.11"
 
       - name: Aggregate sources
-        run: python3 aggregate.py --out docs --max-nodes 2000 --probe
+        run: python3 aggregate.py --out docs --max-nodes 2000 --probe --top 40
 
       - name: Commit and push
         run: |

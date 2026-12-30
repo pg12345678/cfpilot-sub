@@ -159,18 +159,69 @@ def parse_host_port(uri):
 
 
 def tcp_probe(item, timeout):
+    """对节点做一次 TCP 连接探测，返回连接耗时（毫秒）；不可达返回 None。"""
     parsed = parse_host_port(item)
     if not parsed:
-        return False
+        return None
     host, port = parsed
-    if ":" in host and not host.startswith("["):
-        host = host
     try:
+        t0 = time.perf_counter()
         s = socket.create_connection((host, port), timeout=timeout)
+        elapsed_ms = (time.perf_counter() - t0) * 1000.0
         s.close()
-        return True
+        return round(elapsed_ms, 1)
     except Exception:
-        return False
+        return None
+
+
+def node_summary(uri, latency_ms):
+    """提取用于报告展示的节点元信息（不包含凭据）。"""
+    scheme = uri.split("://", 1)[0].lower()
+    parsed = parse_host_port(uri)
+    name = ""
+    if "#" in uri:
+        name = urllib.parse.unquote(uri.split("#", 1)[1])
+    elif scheme == "vmess":
+        try:
+            obj = json.loads(decode_b64(uri.split("://", 1)[1].split("#", 1)[0]) or "{}")
+            name = str(obj.get("ps", ""))
+        except Exception:
+            pass
+    return {
+        "latency_ms": latency_ms,
+        "protocol": scheme,
+        "server": parsed[0] if parsed else None,
+        "port": parsed[1] if parsed else None,
+        "name": name[:80],
+    }
+
+
+def pick_top_nodes(ranked, limit):
+    """按延迟升序取前 limit 个节点；优先保证 server:port 不重复，不足时再用剩余节点补齐。"""
+    if limit <= 0:
+        return []
+    ordered = sorted(ranked, key=lambda x: x[1])  # sorted 是稳定排序，同延迟保持源顺序
+    picked = []
+    seen_endpoints = set()
+    picked_set = set()
+    for uri, ms in ordered:
+        parsed = parse_host_port(uri)
+        key = (parsed[0].lower(), parsed[1]) if parsed else ("", uri)
+        if key in seen_endpoints:
+            continue
+        seen_endpoints.add(key)
+        picked.append((uri, ms))
+        picked_set.add(uri)
+        if len(picked) >= limit:
+            return picked
+    for uri, ms in ordered:
+        if uri in picked_set:
+            continue
+        picked.append((uri, ms))
+        picked_set.add(uri)
+        if len(picked) >= limit:
+            break
+    return picked
 
 
 def main():
@@ -184,7 +235,13 @@ def main():
     ap.add_argument("--probe", action="store_true", help="对节点做 TCP 连通性筛选")
     ap.add_argument("--probe-timeout", type=float, default=1.2)
     ap.add_argument("--probe-workers", type=int, default=80)
+    ap.add_argument("--top", type=int, default=0,
+                    help="按 TCP 连接延迟升序保留前 N 个节点，额外输出 topN.txt / topN_raw.txt（自动开启 --probe）")
     args = ap.parse_args()
+    if args.top < 0:
+        ap.error("--top must be >= 0")
+    if args.top > 0:
+        args.probe = True
 
     here = os.path.dirname(os.path.abspath(__file__))
     sources_path = args.sources if os.path.isabs(args.sources) else os.path.join(here, args.sources)
@@ -224,13 +281,22 @@ def main():
 
     selected = unique[:args.max_nodes]
     reachable = 0
+    top_nodes = []
     if args.probe and selected:
-        print("[*] TCP probing %d nodes..." % len(selected))
+        print("[*] TCP latency probing %d nodes..." % len(selected))
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.probe_workers) as ex:
-            flags = list(ex.map(lambda u: tcp_probe(u, args.probe_timeout), selected))
-        selected = [u for u, ok in zip(selected, flags) if ok]
-        reachable = len(selected)
+            latencies = list(ex.map(lambda u: tcp_probe(u, args.probe_timeout), selected))
+        ranked = [(u, ms) for u, ms in zip(selected, latencies) if ms is not None]
+        reachable = len(ranked)
+        selected = [u for u, _ in ranked]  # 保持源顺序，供全量订阅使用
         print("    reachable: %d" % reachable)
+        if ranked:
+            fastest = sorted(ranked, key=lambda x: x[1])[:5]
+            print("    fastest: " + ", ".join("%.1fms" % ms for _, ms in fastest))
+            if args.top > 0:
+                top_nodes = pick_top_nodes(ranked, args.top)
+                print("    top %d selected: %.1fms .. %.1fms" % (
+                    len(top_nodes), top_nodes[0][1], top_nodes[-1][1]))
 
     if not selected:
         print("[!] no usable nodes, keep previous output untouched", file=sys.stderr)
@@ -244,6 +310,14 @@ def main():
         f.write(raw_text)
     with open(os.path.join(outdir, "sub.txt"), "w", encoding="ascii") as f:
         f.write(b64_text)
+    top_file = None
+    if args.top > 0 and top_nodes:
+        top_file = "top%d.txt" % args.top
+        top_raw_text = "\n".join(u for u, _ in top_nodes) + "\n"
+        with open(os.path.join(outdir, top_file), "w", encoding="ascii") as f:
+            f.write(base64.b64encode(top_raw_text.encode("utf-8")).decode("ascii"))
+        with open(os.path.join(outdir, "top%d_raw.txt" % args.top), "w", encoding="utf-8") as f:
+            f.write(top_raw_text)
     summary = {
         "updated_at": now.isoformat(timespec="seconds"),
         "timezone": "Asia/Shanghai",
@@ -255,10 +329,19 @@ def main():
         "selected_nodes": len(selected),
         "sources": reports,
     }
+    if args.top > 0:
+        summary["top_requested"] = args.top
+        summary["top_file"] = top_file
+        summary["top_count"] = len(top_nodes)
+        summary["top_nodes"] = [
+            dict(rank=i + 1, **node_summary(u, ms)) for i, (u, ms) in enumerate(top_nodes)
+        ]
     with open(os.path.join(outdir, "report.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=2)
     print("[+] written %d nodes (%d unique before cap) from %d/%d sources -> %s" % (
         len(selected), len(unique), summary["sources_ok"], len(sources), outdir))
+    if top_file:
+        print("[+] top %d by TCP latency -> %s" % (len(top_nodes), os.path.join(outdir, top_file)))
 
 
 if __name__ == "__main__":
