@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02T04:45:10+08:00",
+  "updated_at": "2027-01-02T09:53:10+08:00",
   "timezone": "Asia/Shanghai",
   "sources_total": 43,
-  "sources_ok": 40,
-  "unique_nodes": 18538,
+  "sources_ok": 39,
+  "unique_nodes": 18045,
   "max_nodes": 2000,
   "probe_enabled": true,
-  "selected_nodes": 666,
+  "selected_nodes": 673,
   "sources": [
     {
       "name": "Radikal Top100（上游实测存活前100）",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/top100.txt",
-      "latency_ms": 162,
-      "speed_kbps": 151.9,
+      "latency_ms": 254,
+      "speed_kbps": 112.7,
       "node_count": 100,
       "error": null
     },
@@ -21,8 +21,8 @@
       "name": "MetaFetch 精选池",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/lanzm/MetaFetch@master/list.txt",
-      "latency_ms": 482,
-      "speed_kbps": 573.9,
+      "latency_ms": 320,
+      "speed_kbps": 864.3,
       "node_count": 1614,
       "error": null
     },
@@ -30,8 +30,8 @@
       "name": "MatinGhanbari 分组1",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub1.txt",
-      "latency_ms": 418,
-      "speed_kbps": 169.1,
+      "latency_ms": 127,
+      "speed_kbps": 554.0,
       "node_count": 195,
       "error": null
     },
@@ -39,8 +39,8 @@
       "name": "MatinGhanbari 分组2",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub2.txt",
-      "latency_ms": 428,
-      "speed_kbps": 186.8,
+      "latency_ms": 289,
+      "speed_kbps": 276.1,
       "node_count": 199,
       "error": null
     },
@@ -48,8 +48,8 @@
       "name": "MatinGhanbari 分组3",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub3.txt",
-      "latency_ms": 171,
-      "speed_kbps": 411.6,
+      "latency_ms": 1603,
+      "speed_kbps": 44.0,
       "node_count": 200,
       "error": null
     },
@@ -57,8 +57,8 @@
       "name": "MatinGhanbari 分组4",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub4.txt",
-      "latency_ms": 308,
-      "speed_kbps": 207.6,
+      "latency_ms": 303,
+      "speed_kbps": 211.1,
       "node_count": 199,
       "error": null
     },
@@ -66,8 +66,8 @@
       "name": "MatinGhanbari 分组5",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub5.txt",
-      "latency_ms": 272,
-      "speed_kbps": 238.7,
+      "latency_ms": 300,
+      "speed_kbps": 216.5,
       "node_count": 199,
       "error": null
     },
@@ -75,8 +75,8 @@
       "name": "MatinGhanbari 分组6",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/subs/sub6.txt",
-      "latency_ms": 407,
-      "speed_kbps": 163.4,
+      "latency_ms": 313,
+      "speed_kbps": 212.3,
       "node_count": 200,
       "error": null
     },
@@ -84,8 +84,8 @@
       "name": "MatinGhanbari 合集",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/MatinGhanbari/v2ray-configs@main/subscriptions/base64/all_sub.txt",
-      "latency_ms": 148,
-      "speed_kbps": 9922.5,
+      "latency_ms": 405,
+      "speed_kbps": 3700.5,
       "node_count": 3999,
       "error": null
     },
@@ -93,26 +93,26 @@
       "name": "SolVPN 全量合集",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/all_configs.txt",
-      "latency_ms": 72,
-      "speed_kbps": 862.5,
-      "node_count": 304,
+      "latency_ms": 473,
+      "speed_kbps": 133.3,
+      "node_count": 316,
       "error": null
     },
     {
       "name": "SolVPN 分组1",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub1.txt",
-      "latency_ms": 91,
-      "speed_kbps": 55.8,
-      "node_count": 20,
+      "latency_ms": 153,
+      "speed_kbps": 33.0,
+      "node_count": 18,
       "error": null
     },
     {
       "name": "SolVPN 分组2",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub2.txt",
-      "latency_ms": 603,
-      "speed_kbps": 21.4,
+      "latency_ms": 74,
+      "speed_kbps": 128.8,
       "node_count": 50,
       "error": null
     },
@@ -120,8 +120,8 @@
       "name": "SolVPN 分组3",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub3.txt",
-      "latency_ms": 236,
-      "speed_kbps": 49.1,
+      "latency_ms": 39,
+      "speed_kbps": 291.2,
       "node_count": 50,
       "error": null
     },
@@ -129,8 +129,8 @@
       "name": "SolVPN 分组4",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub4.txt",
-      "latency_ms": 45,
-      "speed_kbps": 202.7,
+      "latency_ms": 1592,
+      "speed_kbps": 6.9,
       "node_count": 50,
       "error": null
     },
@@ -138,8 +138,8 @@
       "name": "SolVPN 分组5",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub5.txt",
-      "latency_ms": 347,
-      "speed_kbps": 27.8,
+      "latency_ms": 458,
+      "speed_kbps": 21.0,
       "node_count": 50,
       "error": null
     },
@@ -147,8 +147,8 @@
       "name": "SolVPN 分组6",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub6.txt",
-      "latency_ms": 586,
-      "speed_kbps": 16.5,
+      "latency_ms": 35,
+      "speed_kbps": 301.9,
       "node_count": 50,
       "error": null
     },
@@ -156,8 +156,8 @@
       "name": "SolVPN 分组7",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub7.txt",
-      "latency_ms": 217,
-      "speed_kbps": 71.3,
+      "latency_ms": 33,
+      "speed_kbps": 456.5,
       "node_count": 50,
       "error": null
     },
@@ -165,8 +165,8 @@
       "name": "SolVPN 分组8",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub8.txt",
-      "latency_ms": 42,
-      "speed_kbps": 315.1,
+      "latency_ms": 61,
+      "speed_kbps": 220.8,
       "node_count": 50,
       "error": null
     },
@@ -174,8 +174,8 @@
       "name": "SolVPN 分组9",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub9.txt",
-      "latency_ms": 349,
-      "speed_kbps": 30.5,
+      "latency_ms": 295,
+      "speed_kbps": 36.1,
       "node_count": 50,
       "error": null
     },
@@ -183,8 +183,8 @@
       "name": "SolVPN 分组10",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/SoliSpirit/SolVPN@main/Subscribes/sub10.txt",
-      "latency_ms": 419,
-      "speed_kbps": 25.4,
+      "latency_ms": 37,
+      "speed_kbps": 328.1,
       "node_count": 50,
       "error": null
     },
@@ -192,8 +192,8 @@
       "name": "海内外 free-nodes",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
-      "latency_ms": 44,
-      "speed_kbps": 633.2,
+      "latency_ms": 314,
+      "speed_kbps": 90.3,
       "node_count": 135,
       "error": null
     },
@@ -201,8 +201,8 @@
       "name": "Pawdroid / Free-servers",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub",
-      "latency_ms": 42,
-      "speed_kbps": 37.8,
+      "latency_ms": 230,
+      "speed_kbps": 6.9,
       "node_count": 5,
       "error": null
     },
@@ -210,17 +210,17 @@
       "name": "ripaojiedian 节点池",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/ripaojiedian/freenode@main/sub",
-      "latency_ms": 42,
-      "speed_kbps": 165.6,
-      "node_count": 19,
+      "latency_ms": 146,
+      "speed_kbps": 38.2,
+      "node_count": 14,
       "error": null
     },
     {
       "name": "TGParse Trojan",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/trojan",
-      "latency_ms": 107,
-      "speed_kbps": 348.7,
+      "latency_ms": 264,
+      "speed_kbps": 142.0,
       "node_count": 149,
       "error": null
     },
@@ -228,8 +228,8 @@
       "name": "TGParse Hysteria2",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/hysteria2",
-      "latency_ms": 383,
-      "speed_kbps": 16.3,
+      "latency_ms": 146,
+      "speed_kbps": 42.6,
       "node_count": 42,
       "error": null
     },
@@ -237,8 +237,8 @@
       "name": "TGParse VMess",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vmess",
-      "latency_ms": 369,
-      "speed_kbps": 592.4,
+      "latency_ms": 191,
+      "speed_kbps": 1143.6,
       "node_count": 585,
       "error": null
     },
@@ -246,8 +246,8 @@
       "name": "TGParse VLESS",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/vless",
-      "latency_ms": 549,
-      "speed_kbps": 1882.7,
+      "latency_ms": 518,
+      "speed_kbps": 1995.2,
       "node_count": 3860,
       "error": null
     },
@@ -255,8 +255,8 @@
       "name": "TGParse Shadowsocks",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Surfboardv2ray/TGParse@main/python/ss",
-      "latency_ms": 236,
-      "speed_kbps": 940.0,
+      "latency_ms": 240,
+      "speed_kbps": 924.3,
       "node_count": 1860,
       "error": null
     },
@@ -264,17 +264,17 @@
       "name": "NoMoreWalls",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
-      "latency_ms": 51,
-      "speed_kbps": 1666.8,
-      "node_count": 331,
+      "latency_ms": 40,
+      "speed_kbps": 1930.7,
+      "node_count": 306,
       "error": null
     },
     {
       "name": "ermaozi v2ray",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
-      "latency_ms": 107,
-      "speed_kbps": 775.7,
+      "latency_ms": 277,
+      "speed_kbps": 299.5,
       "node_count": 412,
       "error": null
     },
@@ -282,8 +282,8 @@
       "name": "Auto_proxy 长期订阅",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/w1770946466/Auto_proxy@main/Long_term_subscription_num",
-      "latency_ms": 523,
-      "speed_kbps": 318.4,
+      "latency_ms": 325,
+      "speed_kbps": 511.8,
       "node_count": 560,
       "error": null
     },
@@ -291,35 +291,35 @@
       "name": "mahdibland Eternity",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/mahdibland/ShadowsocksAggregator@master/Eternity.txt",
-      "latency_ms": 41,
-      "speed_kbps": 687.3,
+      "latency_ms": 33,
+      "speed_kbps": 842.4,
       "node_count": 200,
       "error": null
     },
     {
       "name": "zhangkai speednodes",
-      "ok": true,
-      "url": "https://testingcf.jsdelivr.net/gh/zhangkaiitugithub/passcro@main/speednodes.txt",
-      "latency_ms": 62,
-      "speed_kbps": 526.9,
-      "node_count": 63,
-      "error": null
+      "ok": false,
+      "url": null,
+      "latency_ms": null,
+      "speed_kbps": null,
+      "node_count": 0,
+      "error": "no nodes parsed"
     },
     {
       "name": "shaoyouvip 每日实测",
       "ok": true,
       "url": "https://gcore.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt",
-      "latency_ms": 82,
-      "speed_kbps": 70.4,
-      "node_count": 16,
+      "latency_ms": 340,
+      "speed_kbps": 41.5,
+      "node_count": 35,
       "error": null
     },
     {
       "name": "Ruk1ng001 freeSub",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/Ruk1ng001/freeSub@main/v2ray",
-      "latency_ms": 234,
-      "speed_kbps": 60.7,
+      "latency_ms": 227,
+      "speed_kbps": 62.7,
       "node_count": 4,
       "error": null
     },
@@ -327,8 +327,8 @@
       "name": "freefq",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/freefq/free@master/v2",
-      "latency_ms": 42,
-      "speed_kbps": 154.0,
+      "latency_ms": 178,
+      "speed_kbps": 36.6,
       "node_count": 15,
       "error": null
     },
@@ -336,8 +336,8 @@
       "name": "free18",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/free18/v2ray@main/v.txt",
-      "latency_ms": 92,
-      "speed_kbps": 20.5,
+      "latency_ms": 147,
+      "speed_kbps": 13.0,
       "node_count": 4,
       "error": null
     },
@@ -345,8 +345,8 @@
       "name": "vxiaov free_proxies",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/vxiaov/free_proxies@main/links.txt",
-      "latency_ms": 109,
-      "speed_kbps": 25.1,
+      "latency_ms": 271,
+      "speed_kbps": 10.2,
       "node_count": 10,
       "error": null
     },
@@ -354,8 +354,8 @@
       "name": "Radikal 全量池",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs.txt",
-      "latency_ms": 784,
-      "speed_kbps": 3077.9,
+      "latency_ms": 595,
+      "speed_kbps": 4049.6,
       "node_count": 9143,
       "error": null
     },
@@ -363,8 +363,8 @@
       "name": "Radikal base64 全量",
       "ok": true,
       "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
-      "latency_ms": 725,
-      "speed_kbps": 4745.0,
+      "latency_ms": 439,
+      "speed_kbps": 7835.6,
       "node_count": 9779,
       "error": null
     },
@@ -402,55 +402,55 @@
   "top_nodes": [
     {
       "rank": 1,
-      "latency_ms": 1.3,
+      "latency_ms": 5.2,
       "protocol": "vless",
-      "server": "54.148.89.32",
-      "port": 443,
-      "name": "US 🇺🇸 | @Raydikalx | 879454"
-    },
-    {
-      "rank": 2,
-      "latency_ms": 5.8,
-      "protocol": "vmess",
-      "server": "172.67.179.199",
-      "port": 443,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:48.44ms"
-    },
-    {
-      "rank": 3,
-      "latency_ms": 6.0,
-      "protocol": "vless",
-      "server": "172.67.156.147",
-      "port": 443,
-      "name": "JP 🇯🇵 | @Raydikalx | 189305"
-    },
-    {
-      "rank": 4,
-      "latency_ms": 6.1,
-      "protocol": "vmess",
-      "server": "elma.ns.cloudflare.com",
-      "port": 2087,
-      "name": "🇺🇸 United States-4070"
-    },
-    {
-      "rank": 5,
-      "latency_ms": 6.1,
-      "protocol": "vless",
-      "server": "172.67.187.18",
-      "port": 2087,
+      "server": "151.101.0.155",
+      "port": 80,
       "name": "@Hope_Net-join-us-on-Telegram"
     },
     {
+      "rank": 2,
+      "latency_ms": 5.2,
+      "protocol": "ss",
+      "server": "151.101.2.165",
+      "port": 80,
+      "name": "@Hope_Net-join-us-on-Telegram"
+    },
+    {
+      "rank": 3,
+      "latency_ms": 5.2,
+      "protocol": "ss",
+      "server": "104.17.147.22",
+      "port": 8880,
+      "name": "@Hope_Net-join-us-on-Telegram"
+    },
+    {
+      "rank": 4,
+      "latency_ms": 5.3,
+      "protocol": "ss",
+      "server": "66.163.122.94",
+      "port": 19999,
+      "name": "US 🇺🇸 | @Raydikalx | ACDE7F"
+    },
+    {
+      "rank": 5,
+      "latency_ms": 5.3,
+      "protocol": "ss",
+      "server": "173.245.59.100",
+      "port": 2095,
+      "name": "@Hope_Net-join-us-on-Telegram`"
+    },
+    {
       "rank": 6,
-      "latency_ms": 6.1,
+      "latency_ms": 5.4,
       "protocol": "vless",
-      "server": "104.27.125.158",
+      "server": "185.16.110.111",
       "port": 443,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:50.11ms`"
+      "name": "👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8.42ms`"
     },
     {
       "rank": 7,
-      "latency_ms": 6.1,
+      "latency_ms": 5.4,
       "protocol": "vless",
       "server": "162.159.153.2",
       "port": 443,
@@ -458,265 +458,265 @@
     },
     {
       "rank": 8,
-      "latency_ms": 6.2,
-      "protocol": "trojan",
-      "server": "104.21.46.90",
-      "port": 443,
-      "name": "365"
-    },
-    {
-      "rank": 9,
-      "latency_ms": 6.2,
-      "protocol": "vless",
-      "server": "104.26.15.85",
-      "port": 8080,
-      "name": "@Hope_Net-join-us-on-Telegram"
-    },
-    {
-      "rank": 10,
-      "latency_ms": 6.2,
-      "protocol": "vless",
-      "server": "104.17.147.22",
-      "port": 8443,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:8.49ms`"
-    },
-    {
-      "rank": 11,
-      "latency_ms": 6.2,
+      "latency_ms": 5.4,
       "protocol": "ss",
-      "server": "172.66.44.126",
-      "port": 443,
-      "name": "@Hope_Net-join-us-on-Telegram`"
-    },
-    {
-      "rank": 12,
-      "latency_ms": 6.2,
-      "protocol": "ss",
-      "server": "172.67.200.11",
-      "port": 443,
-      "name": "[🇨🇦]t.me/ConfigsHub`"
-    },
-    {
-      "rank": 13,
-      "latency_ms": 6.2,
-      "protocol": "ss",
-      "server": "104.26.14.16",
-      "port": 2096,
-      "name": "@Hope_Net-join-us-on-Telegram`"
-    },
-    {
-      "rank": 14,
-      "latency_ms": 6.3,
-      "protocol": "trojan",
-      "server": "172.67.181.193",
-      "port": 443,
-      "name": "342"
-    },
-    {
-      "rank": 15,
-      "latency_ms": 6.3,
-      "protocol": "vless",
       "server": "162.159.10.162",
       "port": 2086,
       "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:8.37ms`"
     },
     {
-      "rank": 16,
-      "latency_ms": 6.3,
-      "protocol": "vless",
-      "server": "188.114.96.3",
-      "port": 8080,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:64.16ms`"
+      "rank": 9,
+      "latency_ms": 5.4,
+      "protocol": "ss",
+      "server": "172.67.187.18",
+      "port": 2087,
+      "name": "@Hope_Net-join-us-on-Telegram"
     },
     {
-      "rank": 17,
-      "latency_ms": 6.3,
-      "protocol": "vless",
-      "server": "185.148.104.13",
+      "rank": 10,
+      "latency_ms": 5.4,
+      "protocol": "ss",
+      "server": "zmaoz.faculty.ucdavis.edu",
+      "port": 80,
+      "name": "@meli_proxyy"
+    },
+    {
+      "rank": 11,
+      "latency_ms": 5.4,
+      "protocol": "ss",
+      "server": "151.101.128.155",
       "port": 80,
       "name": "@Hope_Net-join-us-on-Telegram"
     },
     {
-      "rank": 18,
-      "latency_ms": 6.3,
+      "rank": 12,
+      "latency_ms": 5.4,
       "protocol": "ss",
       "server": "154.92.9.176",
       "port": 443,
       "name": "@Hope_Net-join-us-on-Telegram`"
     },
     {
-      "rank": 19,
-      "latency_ms": 6.3,
+      "rank": 13,
+      "latency_ms": 5.5,
+      "protocol": "vless",
+      "server": "66.163.122.94",
+      "port": 52014,
+      "name": "US 🇺🇸 | @Raydikalx | 3758D6"
+    },
+    {
+      "rank": 14,
+      "latency_ms": 5.5,
+      "protocol": "vless",
+      "server": "104.21.6.186",
+      "port": 443,
+      "name": "JP 🇯🇵 | @Raydikalx | CF55CC"
+    },
+    {
+      "rank": 15,
+      "latency_ms": 5.5,
+      "protocol": "vless",
+      "server": "104.16.209.110",
+      "port": 443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:15.11ms`"
+    },
+    {
+      "rank": 16,
+      "latency_ms": 5.5,
+      "protocol": "vless",
+      "server": "151.101.64.155",
+      "port": 80,
+      "name": "[🇨🇦]t.me/ConfigsHub`"
+    },
+    {
+      "rank": 17,
+      "latency_ms": 5.5,
       "protocol": "ss",
-      "server": "172.67.204.75",
+      "server": "172.67.200.11",
       "port": 443,
       "name": "[🇨🇦]t.me/ConfigsHub`"
     },
     {
-      "rank": 20,
-      "latency_ms": 6.3,
+      "rank": 18,
+      "latency_ms": 5.5,
       "protocol": "ss",
-      "server": "104.17.147.22",
-      "port": 8880,
-      "name": "@Hope_Net-join-us-on-Telegram"
-    },
-    {
-      "rank": 21,
-      "latency_ms": 6.4,
-      "protocol": "trojan",
-      "server": "104.21.57.88",
+      "server": "205.233.181.174",
       "port": 443,
-      "name": "223"
+      "name": "[🇺🇸]t.me/ConfigsHub`"
     },
     {
-      "rank": 22,
-      "latency_ms": 6.4,
-      "protocol": "vless",
-      "server": "104.17.70.206",
-      "port": 8443,
-      "name": "SG 🇸🇬 | @Raydikalx | 7D3A5A"
-    },
-    {
-      "rank": 23,
-      "latency_ms": 6.4,
-      "protocol": "vless",
-      "server": "172.66.40.229",
-      "port": 2096,
-      "name": "SG 🇸🇬 | @Raydikalx | 4B3A31"
-    },
-    {
-      "rank": 24,
-      "latency_ms": 6.4,
-      "protocol": "vless",
-      "server": "172.67.247.113",
-      "port": 2083,
-      "name": "DE 🇩🇪 | @Raydikalx | CB7DAC"
-    },
-    {
-      "rank": 25,
-      "latency_ms": 6.4,
-      "protocol": "trojan",
-      "server": "141.101.121.163",
-      "port": 2053,
-      "name": "👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-    },
-    {
-      "rank": 26,
-      "latency_ms": 6.4,
-      "protocol": "vless",
+      "rank": 19,
+      "latency_ms": 5.5,
+      "protocol": "ss",
       "server": "104.17.199.61",
       "port": 443,
       "name": "telegram"
     },
     {
-      "rank": 27,
-      "latency_ms": 6.4,
-      "protocol": "vless",
-      "server": "66.179.48.46",
-      "port": 443,
-      "name": "@V2ray1_Ng"
-    },
-    {
-      "rank": 28,
-      "latency_ms": 6.4,
-      "protocol": "ss",
-      "server": "104.26.12.54",
-      "port": 443,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:51.12ms`"
-    },
-    {
-      "rank": 29,
-      "latency_ms": 6.4,
-      "protocol": "ss",
-      "server": "www.speedtest.net",
-      "port": 80,
-      "name": "[🇨🇦]t.me/ConfigsHub`"
-    },
-    {
-      "rank": 30,
-      "latency_ms": 6.4,
-      "protocol": "ss",
-      "server": "www.speedtest.net",
-      "port": 2053,
-      "name": "telegram"
-    },
-    {
-      "rank": 31,
-      "latency_ms": 6.4,
+      "rank": 20,
+      "latency_ms": 5.5,
       "protocol": "ss",
       "server": "154.92.9.151",
       "port": 443,
       "name": "@Hope_Net-join-us-on-Telegram"
     },
     {
-      "rank": 32,
-      "latency_ms": 6.4,
-      "protocol": "ss",
-      "server": "104.26.14.85",
+      "rank": 21,
+      "latency_ms": 5.6,
+      "protocol": "vmess",
+      "server": "172.67.179.199",
+      "port": 443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:48.44ms"
+    },
+    {
+      "rank": 22,
+      "latency_ms": 5.6,
+      "protocol": "vless",
+      "server": "104.26.15.85",
       "port": 8080,
       "name": "@Hope_Net-join-us-on-Telegram"
     },
     {
-      "rank": 33,
-      "latency_ms": 6.5,
-      "protocol": "vmess",
-      "server": "104.18.86.131",
-      "port": 443,
-      "name": "🇺🇸 1488"
-    },
-    {
-      "rank": 34,
-      "latency_ms": 6.5,
+      "rank": 23,
+      "latency_ms": 5.6,
       "protocol": "vless",
-      "server": "188.114.97.6",
-      "port": 2083,
-      "name": "DE 🇩🇪 | @Raydikalx | E9D9CE"
+      "server": "45.131.5.253",
+      "port": 80,
+      "name": "[🏁]t.me/ConfigsHub`"
     },
     {
-      "rank": 35,
-      "latency_ms": 6.5,
+      "rank": 24,
+      "latency_ms": 5.6,
+      "protocol": "ss",
+      "server": "104.26.12.54",
+      "port": 443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:51.12ms`"
+    },
+    {
+      "rank": 25,
+      "latency_ms": 5.6,
+      "protocol": "ss",
+      "server": "66.179.48.46",
+      "port": 443,
+      "name": "@V2ray1_Ng"
+    },
+    {
+      "rank": 26,
+      "latency_ms": 5.7,
       "protocol": "vless",
-      "server": "104.21.46.87",
+      "server": "151.101.1.242",
       "port": 443,
-      "name": "DE 🇩🇪 | @Raydikalx | D0A053"
+      "name": "US 🇺🇸 | @Raydikalx | 7DD691"
     },
     {
-      "rank": 36,
-      "latency_ms": 6.5,
-      "protocol": "vmess",
-      "server": "guanwang.awsno.com",
-      "port": 443,
-      "name": "US 🇺🇸 | @Raydikalx | 028A48"
-    },
-    {
-      "rank": 37,
-      "latency_ms": 6.5,
-      "protocol": "vmess",
-      "server": "172.67.183.220",
-      "port": 443,
-      "name": "telegram 🍀 DailyV2ry"
-    },
-    {
-      "rank": 38,
-      "latency_ms": 6.5,
-      "protocol": "trojan",
-      "server": "172.67.204.22",
+      "rank": 27,
+      "latency_ms": 5.7,
+      "protocol": "vless",
+      "server": "172.67.204.75",
       "port": 443,
       "name": "[🇨🇦]t.me/ConfigsHub`"
     },
     {
-      "rank": 39,
-      "latency_ms": 6.5,
+      "rank": 28,
+      "latency_ms": 5.7,
       "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 8880,
-      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:15.62ms`"
+      "server": "104.17.147.22",
+      "port": 8443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:8.49ms`"
+    },
+    {
+      "rank": 29,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "188.114.99.137",
+      "port": 2083,
+      "name": "DE 🇩🇪 | @Raydikalx | 02CC50"
+    },
+    {
+      "rank": 30,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "151.101.193.242",
+      "port": 443,
+      "name": "US 🇺🇸 | @Raydikalx | BDDC20"
+    },
+    {
+      "rank": 31,
+      "latency_ms": 5.8,
+      "protocol": "trojan",
+      "server": "104.21.58.135",
+      "port": 443,
+      "name": "[🇨🇦]t.me/ConfigsHub`"
+    },
+    {
+      "rank": 32,
+      "latency_ms": 5.8,
+      "protocol": "trojan",
+      "server": "172.67.200.238",
+      "port": 443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:50.98ms`"
+    },
+    {
+      "rank": 33,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "104.18.41.190",
+      "port": 8443,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:8.21ms`"
+    },
+    {
+      "rank": 34,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "172.67.204.84",
+      "port": 2053,
+      "name": "👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:67.44ms`"
+    },
+    {
+      "rank": 35,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "199.34.228.162",
+      "port": 443,
+      "name": "[🇺🇸]t.me/ConfigsHub`"
+    },
+    {
+      "rank": 36,
+      "latency_ms": 5.8,
+      "protocol": "vless",
+      "server": "104.21.73.239",
+      "port": 443,
+      "name": "@meli_proxyy`"
+    },
+    {
+      "rank": 37,
+      "latency_ms": 5.8,
+      "protocol": "ss",
+      "server": "162.159.1.33",
+      "port": 443,
+      "name": "@meli_proxyy"
+    },
+    {
+      "rank": 38,
+      "latency_ms": 5.9,
+      "protocol": "vless",
+      "server": "104.19.0.1",
+      "port": 443,
+      "name": "SG 🇸🇬 | @Raydikalx | CEFC23"
+    },
+    {
+      "rank": 39,
+      "latency_ms": 5.9,
+      "protocol": "vless",
+      "server": "172.66.40.229",
+      "port": 2096,
+      "name": "SG 🇸🇬 | @Raydikalx | 4B3A31"
     },
     {
       "rank": 40,
-      "latency_ms": 6.5,
-      "protocol": "vless",
-      "server": "188.114.96.1",
+      "latency_ms": 5.9,
+      "protocol": "trojan",
+      "server": "172.67.204.22",
       "port": 443,
       "name": "[🇨🇦]t.me/ConfigsHub`"
     }
